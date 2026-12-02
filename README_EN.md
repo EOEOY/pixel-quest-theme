@@ -1,8 +1,10 @@
 # Pixel Quest Theme
 
-[中文](README_CN.md) | English
+[中文](README.md) | English
 
 A pixel-RPG sample built on DiceFrame's v3 full theme contract: hard 3px frames, offset pixel shadows, dither textures, quest-board copy overrides and whitelisted region reordering.
+
+> Requires DiceFrame **4.0.0** or newer (v3 full theme contract).
 
 ## Capabilities
 
